@@ -34,6 +34,17 @@ ideas.append(
     )
 )
 
+ideas.append(
+    AppIdea(
+        owner: "Alan Vélazquez",
+        semester: "4to semestre",
+        appName: "brawl 2",
+        problem: "Solucianar bugs y mejorar el diseño.",
+        flagshipFeature: "Aprender Git sin estrés y ser un exitoso.",
+        swiftConcept: "list"
+    )
+)
+
 func renderLaunchBoard(_ ideas: [AppIdea]) {
     print("🚀 ============================================== 🚀")
     print("📱             iOS Launch Lab                   📱")
